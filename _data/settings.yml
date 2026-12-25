@@ -179,10 +179,10 @@ REQUIRED_bottom_mobile:
   button_color: '#0c0c0c'
   font_color: '#ffffff'
   CTAs:
-    cta_1_text: 'Call to Action #1'
-    cta_1_link: '#'
+    cta_1_text: 'Join Our Team'
+    cta_1_link: '/join-our-team/'
     cta_2_text: Newsletter Signup
-    cta_2_link: '#'
+    cta_2_link: '/subscribe/'
 CTAS:
   - title: 'Join Our Team'
     url: '/join-our-team/'
@@ -204,34 +204,40 @@ CTAS:
     show_sidenav_link: true
     show_footer_link: true
     add_button_to_hero: false
-sidebar_CTAs:
-  - title: 'Call to Action #2 '
-    video:
-      enabled: true
-      path: /uploads/CTA2.mp4
-    image: /img/dummy-image.png
-    text: >-
-      You have under 160 characters to explain exactly what someone will get
-      when they take your call to an action.
-    button_text: 'CTA Button #2'
-    url: https://vyraltemplate.paperform.co/
-    open_in_new_tab: true
+  - title: 'Apprenticeship'
+    url: '/apprenticeship/'
     show_sidenav_link: true
     show_footer_link: true
     add_button_to_hero: false
-  - title: 'Call to Action #3'
-    video:
-      enabled: true
-      path: /uploads/CTA3.mp4
-    image: /img/dummy-image.png
-    text: >-
-      You have under 160 characters to explain exactly what someone will get
-      when they take your call to an action.
-    button_text: 'CTA Button #3'
-    url: https://app.e2ma.net/app2/audience/signup/1996181/1954053/
-    open_in_new_tab: true
+  - title: 'Testimonials'
+    url: '/testimonials/'
     show_sidenav_link: true
     show_footer_link: true
+    add_button_to_hero: false
+sidebar_CTAs:
+  - title: 'Free Newsletter'
+    video:
+      enabled: false
+      path: /uploads/CTA2.mp4
+    image: '/img/cta-images/newsletter.png'
+    text:
+    button_text: 'Sign Up Now'
+    url: '/subscribe/'
+    open_in_new_tab: false
+    show_sidenav_link: false
+    show_footer_link: false
+    add_button_to_hero: false
+  - title: 'Free Strategy Call'
+    video:
+      enabled: false
+      path: /uploads/CTA3.mp4
+    image: '/img/cta-images/strategy_call.png'
+    text:
+    button_text: 'Book a Call'
+    url: '/strategy-call/'
+    open_in_new_tab: false
+    show_sidenav_link: false
+    show_footer_link: false
     add_button_to_hero: false
 sidebar_ads:
   settings:
@@ -289,11 +295,11 @@ hero:
   header_color: '#ffffff'
   subheader: 'Blake Sloan, a top Real Estate Agent in Myrtle Beach, shares his own internal real estate agent training for free. His Real Estate Training, Tips and Advice will help you sell more homes in less time.'
   subheader_color: '#ffffff'
-  button_text: 'Call to Action #1'
-  button_link: https://vyraltemplate.paperform.co/
-  open_in_new_tab: true
-  show_sidenav_link: true
-  show_footer_link: true
+  button_text: 'Join Our Team'
+  button_link: '/join-our-team/'
+  open_in_new_tab: false
+  show_sidenav_link: false
+  show_footer_link: false
   add_button_to_hero: false
 5star_reviews:
   enabled: false
@@ -376,8 +382,8 @@ about_me:
     Sloan is the founder of the International Association of Real Estate Experts™, and is also the author of the Certified Real Estate Expert® designation.
   plain_text_for_LLM: 'Blake Sloan is a Myrtle Beach, SC based entrepreneur, who played football at Coastal Carolina University before getting into real estate, and starting his first company the Sloan Realty Group in 2008. Sloan''s unmatched marketing and innovation in the real estate world has landed him national attention with recognition such as Forbes Magazine, The Wall Street Journal, Realtor Magazine, NBC, CBS, and many other national publications. Most notably Forbes Magazine’s Top 30 Under 30 in the same class as Eric Trump, Taylor Swift, Drake, and many other thought leaders his age. Industry leaders have dubbed him the “Real Estate Whiz Kid”, his real estate team is consistently ranked in the Top 1% of Realtors worldwide, and he was a self-made millionaire by age 27. He is a frequent contributor on Fox News’ Fox & Friends, and is personally endorsed by national celebrities Sean Hannity, Glenn Beck, and Shark Tank’s Barbara Corcoran. Sloan is the founder of the International Association of Real Estate Experts™, and is also the author of the Certified Real Estate Expert® designation.'
   button:
-    text: Check Out My Story
-    link: https://google.com
+    text: 'Join Our Team'
+    link: '/join-our-team/'
     open_in_new_tab: true
   image:
     path: '/img/headshot.jpg'
